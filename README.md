@@ -2,7 +2,7 @@
   
 # 👋 Hey! I'm Riddhima Agarwal
 
-### 2nd Year Student | CSE • Passionate about Problem Solving & Development
+### 3rd Year Student | CSE • Passionate about Problem Solving & Development
 
 [![Profile Views](https://komarev.com/ghpvc/?username=RiddhimaAgarwal28&label=Profile%20views&color=0e75b6&style=flat-square&logo=github)](https://github.com/RiddhimaAgarwal28)
 [![GitHub followers](https://img.shields.io/github/followers/RiddhimaAgarwal28?style=flat-square&logo=github)](https://github.com/RiddhimaAgarwal28)
